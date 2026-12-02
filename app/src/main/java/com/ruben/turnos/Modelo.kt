@@ -77,6 +77,8 @@ object Textos {
         "Vac" -> "Vacaciones"
         "AP" -> "Asuntos propios"
         "Comp" -> "Compensación"
+        "Nav" -> "Navidad"
+        "SS" -> "Semana Santa"
         "Car" -> "Día de caridad"
         else -> "Día libre"
     }
